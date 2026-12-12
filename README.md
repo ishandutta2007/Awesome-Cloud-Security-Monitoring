@@ -1,76 +1,149 @@
 # Awesome-Cloud-Security-Monitoring
 
-# Top Cloud Security Monitoring Tools Ecosystem
-
-<p align="center">
-  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
-  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-  <img src="https://shields.io" alt="Stars"/>
-  <img src="https://shields.io" alt="Forks"/>
-  <img src="https://shields.io" alt="Issues"/>
-  <img src="https://shields.io" alt="License"/>
-  <img src="https://shields.io" alt="PRs Welcome"/>
-  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-</p>
-
----
-
-# 🚀 Awesome Cloud Security Monitoring
-
-> 🌟 A curated directory of leading Cloud Security Monitoring platforms, Cloud SIEM, CDR, & XDR suites, and open-source SIEM/XDR (`Wazuh`, `Security Onion`, `Graylog`), eBPF runtime threat detection (`Falco`, `Cilium Tetragon`, `Aqua Tracee`), detection-as-code (`Sigma`, `Panther/StreamAlert`, `Matano`), and network intrusion & threat intel (`Suricata`, `Zeek`, `MISP`, `TheHive`) repositories.
-
----
-
-## 📌 Overview
-
-Modern **Cloud Security Monitoring** continuously detects, correlates, and responds to active threats across cloud control planes (**AWS CloudTrail**, **Azure Activity Logs**, **GCP Audit Logs**), Kubernetes clusters, Linux/Windows workloads, and identity providers. Combining **Cloud Security Information & Event Management (Cloud SIEM)**, **Cloud Detection & Response (CDR)**, **Extended Detection & Response (XDR)**, and **Detection-as-Code**, security teams achieve sub-minute Mean Time to Detect (MTTD) and automated incident containment.
-
-This repository tracks the modern Cloud Security Monitoring landscape across two distinct layers:
-- ☁️ **SaaS / Hosted Platforms**: Enterprise Cloud SIEM, CDR, XDR, and AI-driven security monitoring suites (e.g., Microsoft Sentinel, CrowdStrike Falcon Next-Gen SIEM, Datadog Cloud SIEM, Wiz Defend, Cisco Splunk Cloud, FortiCNAPP / Lacework, SentinelOne Singularity AI SIEM, Sysdig Secure, Sumo Logic Cloud SIEM, Panther).
-- 🛠️ **Open-Source GitHub Projects**: Unified SIEM & XDR platforms (`Wazuh`, `Security Onion`, `OpenSearch Security Analytics`, `Graylog`), eBPF runtime threat detection (`Falco`, `Cilium Tetragon`, `Aqua Tracee`, `osquery`), Detection-as-Code & serverless security lakes (`Sigma`, `Matano`, `YARA`), network IDS/NSM (`Suricata`, `Zeek`), and SOAR & threat intelligence (`MISP`, `Velociraptor`, `Shuffle`).
-
----
-
-## 📑 Table of Contents
-
-- [💡 Core Cloud Security Monitoring Concepts](#-core-cloud-security-monitoring-concepts)
-- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
-  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
-- [📈 Star History](#-star-history)
-- [💖 Support](#-support)
-- [🤝 How to Contribute](#-how-to-contribute)
-- [⚖️ Disclaimer](#️-disclaimer)
-
----
-
-## 💡 Core Cloud Security Monitoring Concepts
-
-| Concept / Layer | Full Form / Mechanism | Primary Focus |
-|:---|:---|:---|
-| **Cloud SIEM & Security Data Lakes** | Security Information & Event Management on Decoupled Object Storage (`Parquet/Iceberg`) | 📊 Ingesting high-volume CloudTrail, VPC Flow, DNS, and Okta/Entra logs at scale without legacy ingestion taxes. |
-| **CDR, XDR & eBPF Runtime Detection** | Cloud Detection & Response + Kernel Syscall Telemetry (`Falco`, `osquery`) | ⚡ Detecting privilege escalation, crypto-mining, container escapes, and anomalous API calls in real time. |
-| **Detection-as-Code & Automated SOAR** | Version-Controlled Rules (`Sigma`, `Python`, `YARA`) + Automated Playbooks | 🤖 Testing, reviewing, and deploying threat-hunting rules via Git CI/CD while auto-isolating compromised cloud keys/hosts. |
-
----
-
-## 📊 Sector Overview & Market Dynamics
-
-> The global Cloud Security Monitoring, Cloud SIEM, and XDR market exceeds **$24 billion+** in 2026 and is projected to surpass **$62 billion by 2033** (**14.6%+ CAGR**), driven by AI SOC copilots, OCSF (Open Cybersecurity Schema Framework) data lakes, and real-time Cloud Detection & Response (CDR). Enterprise leaders (**Microsoft Sentinel**, **CrowdStrike**, **Datadog**, **Wiz**, **Splunk Cloud**, **SentinelOne**, **Sysdig**, **Sumo Logic**, **FortiCNAPP / Lacework**, **Panther**) anchor commercial deployments, while open-source platforms (**Wazuh**, **Falco**, **Sigma**, **Suricata**, **Zeek**, **osquery**, **Velociraptor**, **Matano**) empower SecOps teams to build transparent, high-speed detection pipelines.
-
----
-
-## ☁️ SaaS / Hosted Platforms
-
-Below is a detailed comparison of commercial Cloud Security Monitoring, Cloud SIEM, CDR, and XDR platforms. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
-
-| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Monitored Telemetry & Detection Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
-|:---|:---|:---|:---|:---|:---|
-| **[Microsoft Sentinel](https://microsoft.com)** | **~$3T+ Parent Market Cap** (NASDAQ: MSFT) | 🔷 Cloud-native SIEM and SOAR platform powered by Microsoft Security Copilot, unified Defender XDR, and security data lake tiers. | Azure, AWS, GCP, M365, Entra ID, Palo Alto, Syslog/CEF; MITRE ATT&CK analytics & SOAR | **Pay-as-you-go** (Analytics Logs from **~$4.30/GB**; Commitment tiers from **$296/day** for 100 GB/day) | **Permanent Free Tier**: Office 365 & Azure Activity logs **free forever** + **31-day free trial** (up to 10 GB/day) |
-| **[CrowdStrike Falcon Next-Gen SIEM & Cloud](https://crowdstrike.com)** | **~$90B+ Public Market Cap** (NASDAQ: CRWD) | 🦅 AI-native Cloud SIEM, CDR, and XDR platform unifying Falcon endpoint/cloud telemetry with Charlotte AI autonomous investigation. | AWS CloudTrail, Azure, GCP, Kubernetes, CrowdStrike Falcon sensors, Okta, Zscaler | **Ingest / Asset-based** (Starts around **~$10–$22+/asset/month** + third-party data ingest tiers) | **No permanent free tier**; **15-day full-platform free trial** with cloud threat detection |
-| **[Datadog Cloud SIEM & Security](https://datadoghq.com)** | **~$40B+ Market Cap** (NASDAQ: DDOG) | 🐕 Real-time Cloud SIEM and workload threat monitoring analyzing operational logs, cloud audit trails, and eBPF kernel events in one stream. | AWS, Azure, GCP, Kubernetes, Docker, Okta, GitHub, Linux/Windows; OOTB detection rules | **$5/million analyzed log events** (Cloud SIEM ingested & indexed; CSM Pro **$15/host/month**) | **No permanent free tier**; **14-day full-feature free trial** across Cloud SIEM & CSM |
-| **[Wiz (Wiz Defend & Sensor)](https://wiz.io)** | **$32B Acquisition Scale** (Alphabet / Google acquisition) | 🧙 Cloud Detection & Response (CDR) correlating live cloud control-plane logs and eBPF runtime events with the Wiz Security Graph. | AWS CloudTrail, Azure, GCP, Kubernetes, Linux runtime sensor, identity & AI workloads | **Quote-based** (Metered by managed cloud workloads/compute resources; annual enterprise contracts) | **No permanent free tier**; custom cloud detection & graph risk assessment demo |
-| **[Cisco Splunk Cloud Platform (& Enterprise Security)](https://splunk.com)** | **~$220B+ Parent Market Cap** (NASDAQ: CSCO; $28B acquisition) | 🟢 Enterprise Cloud SIEM and security analytics powerhouse featuring SPL querying, Risk-Based Alerting (RBA), and SOAR automation. | AWS, Azure, GCP, Kubernetes, Network Firewalls, Endpoint EDR, 2,500+ Splunkbase apps | **Workload / Ingest-based** (Starts around **~$150/GB/day** annual ingest or SVC compute-unit tiers) | **No permanent free tier**; **14-day Splunk Cloud free trial** (up to 5 GB/day ingest) |
-| **[FortiCNAPP (formerly Lacework)](https://fortinet.com)** | **~$75B+ Parent Market Cap** (NASDAQ: FTNT; acquired Lacework) | 🔷 Behavioral cloud security monitoring platform utilizing **Polygraph®** unsupervised ML to baseline cloud API, process, and network activity. | AWS, Azure, GCP, Kubernetes, Linux/Windows workloads, IAM identities, FortiGate | **Quote-based** (Enterprise subscription scaled by cloud compute instances and vCPUs) | **No permanent free tier**; **14-day free trial** with automated cloud anomaly baselining |
+## Top Cloud Security Monitoring Tools Ecosystem
+
+
+
+<p align="center">
+
+  <a href="https://github.com"><img src="https://shields.io✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+
+  <a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
+
+  <img src="https://shields.io" alt="Stars"/>
+
+  <img src="https://shields.io" alt="Forks"/>
+
+  <img src="https://shields.io" alt="Issues"/>
+
+  <img src="https://shields.io" alt="License"/>
+
+  <img src="https://shields.io" alt="PRs Welcome"/>
+
+  <a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
+
+</p>
+
+
+
+---
+
+
+
+# 🚀 Awesome Cloud Security Monitoring
+
+
+
+> 🌟 A curated directory of leading Cloud Security Monitoring platforms, Cloud SIEM, CDR, & XDR suites, and open-source SIEM/XDR (`Wazuh`, `Security Onion`, `Graylog`), eBPF runtime threat detection (`Falco`, `Cilium Tetragon`, `Aqua Tracee`), detection-as-code (`Sigma`, `Panther/StreamAlert`, `Matano`), and network intrusion & threat intel (`Suricata`, `Zeek`, `MISP`, `TheHive`) repositories.
+
+
+
+---
+
+
+
+## 📌 Overview
+
+
+
+Modern **Cloud Security Monitoring** continuously detects, correlates, and responds to active threats across cloud control planes (**AWS CloudTrail**, **Azure Activity Logs**, **GCP Audit Logs**), Kubernetes clusters, Linux/Windows workloads, and identity providers. Combining **Cloud Security Information & Event Management (Cloud SIEM)**, **Cloud Detection & Response (CDR)**, **Extended Detection & Response (XDR)**, and **Detection-as-Code**, security teams achieve sub-minute Mean Time to Detect (MTTD) and automated incident containment.
+
+
+
+This repository tracks the modern Cloud Security Monitoring landscape across two distinct layers:
+
+- ☁️ **SaaS / Hosted Platforms**: Enterprise Cloud SIEM, CDR, XDR, and AI-driven security monitoring suites (e.g., Microsoft Sentinel, CrowdStrike Falcon Next-Gen SIEM, Datadog Cloud SIEM, Wiz Defend, Cisco Splunk Cloud, FortiCNAPP / Lacework, SentinelOne Singularity AI SIEM, Sysdig Secure, Sumo Logic Cloud SIEM, Panther).
+
+- 🛠️ **Open-Source GitHub Projects**: Unified SIEM & XDR platforms (`Wazuh`, `Security Onion`, `OpenSearch Security Analytics`, `Graylog`), eBPF runtime threat detection (`Falco`, `Cilium Tetragon`, `Aqua Tracee`, `osquery`), Detection-as-Code & serverless security lakes (`Sigma`, `Matano`, `YARA`), network IDS/NSM (`Suricata`, `Zeek`), and SOAR & threat intelligence (`MISP`, `Velociraptor`, `Shuffle`).
+
+
+
+---
+
+
+
+## 📑 Table of Contents
+
+
+
+- [💡 Core Cloud Security Monitoring Concepts](#-core-cloud-security-monitoring-concepts)
+
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+
+  - [Top Open-Source Repositories (Ranked by Stars)](#-top-open-source-repositories-ranked-by-stars)
+
+- [📈 Star History](#-star-history)
+
+- [💖 Support](#-support)
+
+- [🤝 How to Contribute](#-how-to-contribute)
+
+- [⚖️ Disclaimer](#️-disclaimer)
+
+
+
+---
+
+
+
+## 💡 Core Cloud Security Monitoring Concepts
+
+
+
+| Concept / Layer | Full Form / Mechanism | Primary Focus |
+
+|:---|:---|:---|
+
+| **Cloud SIEM & Security Data Lakes** | Security Information & Event Management on Decoupled Object Storage (`Parquet/Iceberg`) | 📊 Ingesting high-volume CloudTrail, VPC Flow, DNS, and Okta/Entra logs at scale without legacy ingestion taxes. |
+
+| **CDR, XDR & eBPF Runtime Detection** | Cloud Detection & Response + Kernel Syscall Telemetry (`Falco`, `osquery`) | ⚡ Detecting privilege escalation, crypto-mining, container escapes, and anomalous API calls in real time. |
+
+| **Detection-as-Code & Automated SOAR** | Version-Controlled Rules (`Sigma`, `Python`, `YARA`) + Automated Playbooks | 🤖 Testing, reviewing, and deploying threat-hunting rules via Git CI/CD while auto-isolating compromised cloud keys/hosts. |
+
+
+
+---
+
+
+
+## 📊 Sector Overview & Market Dynamics
+
+
+
+> The global Cloud Security Monitoring, Cloud SIEM, and XDR market exceeds **$24 billion+** in 2026 and is projected to surpass **$62 billion by 2033** (**14.6%+ CAGR**), driven by AI SOC copilots, OCSF (Open Cybersecurity Schema Framework) data lakes, and real-time Cloud Detection & Response (CDR). Enterprise leaders (**Microsoft Sentinel**, **CrowdStrike**, **Datadog**, **Wiz**, **Splunk Cloud**, **SentinelOne**, **Sysdig**, **Sumo Logic**, **FortiCNAPP / Lacework**, **Panther**) anchor commercial deployments, while open-source platforms (**Wazuh**, **Falco**, **Sigma**, **Suricata**, **Zeek**, **osquery**, **Velociraptor**, **Matano**) empower SecOps teams to build transparent, high-speed detection pipelines.
+
+
+
+---
+
+
+
+## ☁️ SaaS / Hosted Platforms
+
+
+
+Below is a detailed comparison of commercial Cloud Security Monitoring, Cloud SIEM, CDR, and XDR platforms. Platforms are **sorted by size (market cap/valuation/parent scale, descending)**:
+
+
+
+| Product | Company Size (Valuation / Funding / Scale) | Focus & Core Features | Monitored Telemetry & Detection Capabilities | Pricing & Starting Tiers | Free Tier & Free Trial Limits |
+
+|:---|:---|:---|:---|:---|:---|
+
+| **[Microsoft Sentinel](https://microsoft.com)** | **~$3T+ Parent Market Cap** (NASDAQ: MSFT) | 🔷 Cloud-native SIEM and SOAR platform powered by Microsoft Security Copilot, unified Defender XDR, and security data lake tiers. | Azure, AWS, GCP, M365, Entra ID, Palo Alto, Syslog/CEF; MITRE ATT&CK analytics & SOAR | **Pay-as-you-go** (Analytics Logs from **~$4.30/GB**; Commitment tiers from **$296/day** for 100 GB/day) | **Permanent Free Tier**: Office 365 & Azure Activity logs **free forever** + **31-day free trial** (up to 10 GB/day) |
+
+| **[CrowdStrike Falcon Next-Gen SIEM & Cloud](https://crowdstrike.com)** | **~$90B+ Public Market Cap** (NASDAQ: CRWD) | 🦅 AI-native Cloud SIEM, CDR, and XDR platform unifying Falcon endpoint/cloud telemetry with Charlotte AI autonomous investigation. | AWS CloudTrail, Azure, GCP, Kubernetes, CrowdStrike Falcon sensors, Okta, Zscaler | **Ingest / Asset-based** (Starts around **~$10–$22+/asset/month** + third-party data ingest tiers) | **No permanent free tier**; **15-day full-platform free trial** with cloud threat detection |
+
+| **[Datadog Cloud SIEM & Security](https://datadoghq.com)** | **~$40B+ Market Cap** (NASDAQ: DDOG) | 🐕 Real-time Cloud SIEM and workload threat monitoring analyzing operational logs, cloud audit trails, and eBPF kernel events in one stream. | AWS, Azure, GCP, Kubernetes, Docker, Okta, GitHub, Linux/Windows; OOTB detection rules | **$5/million analyzed log events** (Cloud SIEM ingested & indexed; CSM Pro **$15/host/month**) | **No permanent free tier**; **14-day full-feature free trial** across Cloud SIEM & CSM |
+
+| **[Wiz (Wiz Defend & Sensor)](https://wiz.io)** | **$32B Acquisition Scale** (Alphabet / Google acquisition) | 🧙 Cloud Detection & Response (CDR) correlating live cloud control-plane logs and eBPF runtime events with the Wiz Security Graph. | AWS CloudTrail, Azure, GCP, Kubernetes, Linux runtime sensor, identity & AI workloads | **Quote-based** (Metered by managed cloud workloads/compute resources; annual enterprise contracts) | **No permanent free tier**; custom cloud detection & graph risk assessment demo |
+
+| **[Cisco Splunk Cloud Platform (& Enterprise Security)](https://splunk.com)** | **~$220B+ Parent Market Cap** (NASDAQ: CSCO; $28B acquisition) | 🟢 Enterprise Cloud SIEM and security analytics powerhouse featuring SPL querying, Risk-Based Alerting (RBA), and SOAR automation. | AWS, Azure, GCP, Kubernetes, Network Firewalls, Endpoint EDR, 2,500+ Splunkbase apps | **Workload / Ingest-based** (Starts around **~$150/GB/day** annual ingest or SVC compute-unit tiers) | **No permanent free tier**; **14-day Splunk Cloud free trial** (up to 5 GB/day ingest) |
+
+| **[FortiCNAPP (formerly Lacework)](https://fortinet.com)** | **~$75B+ Parent Market Cap** (NASDAQ: FTNT; acquired Lacework) | 🔷 Behavioral cloud security monitoring platform utilizing **Polygraph®** unsupervised ML to baseline cloud API, process, and network activity. | AWS, Azure, GCP, Kubernetes, Linux/Windows workloads, IAM identities, FortiGate | **Quote-based** (Enterprise subscription scaled by cloud compute instances and vCPUs) | **No permanent free tier**; **14-day free trial** with automated cloud anomaly baselining |
+
 | **[SentinelOne Singularity AI SIEM & Cloud](https://sentinelone.com)** | **~$6B–$8B+ Public Market Cap** (NYSE: S) | 💜 Autonomous AI SIEM and Cloud Workload Security platform powered by Purple AI and hyper-fast Singularity Data Lake ingestion. | AWS, Azure, GCP, Kubernetes, Linux/Windows, Okta, Palo Alto, OCSF open telemetry | **Ingest / Workload-based** (Singularity Cloud Workload from **~$15–$25/workload/mo**; AI SIEM by TB/day) | **No permanent free tier**; guided Purple AI & Cloud Security live demo upon inquiry |
