@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Cloud Security Monitoring — Cloud SIEM, CDR, XDR, and eBPF Runtime Detection Banner" width="100%"/>
+</p>
+
 # Awesome-Cloud-Security-Monitoring
 
 ## Top Cloud Security Monitoring Tools Ecosystem
@@ -114,7 +118,9 @@ This repository tracks the modern Cloud Security Monitoring landscape across two
 
 
 
-> The global Cloud Security Monitoring, Cloud SIEM, and XDR market exceeds **$24 billion+** in 2026 and is projected to surpass **$62 billion by 2033** (**14.6%+ CAGR**), driven by AI SOC copilots, OCSF (Open Cybersecurity Schema Framework) data lakes, and real-time Cloud Detection & Response (CDR). Enterprise leaders (**Microsoft Sentinel**, **CrowdStrike**, **Datadog**, **Wiz**, **Splunk Cloud**, **SentinelOne**, **Sysdig**, **Sumo Logic**, **FortiCNAPP / Lacework**, **Panther**) anchor commercial deployments, while open-source platforms (**Wazuh**, **Falco**, **Sigma**, **Suricata**, **Zeek**, **osquery**, **Velociraptor**, **Matano**) empower SecOps teams to build transparent, high-speed detection pipelines.
+> The global **Cloud Security Monitoring, Cloud SIEM, CDR, and XDR** market exceeds **$24 billion+** in 2026 and is projected to surpass **$62 billion by 2033** (**14.6%+ CAGR**), driven by AI SOC copilots, OCSF (Open Cybersecurity Schema Framework) data lakes, and real-time Cloud Detection & Response (CDR).
+>
+> **Market Structure:** The sector is **moderately fragmented** rather than winner-take-all. Enterprise leaders (**Microsoft Sentinel**, **Cisco Splunk Cloud**, **CrowdStrike**, **FortiCNAPP**, **Datadog**, **Wiz**, **SentinelOne**) anchor commercial deployments, while organizations frequently pair them with specialized open-source platforms (**Wazuh**, **Falco**, **Sigma**, **Suricata**, **Zeek**, **osquery**) to avoid vendor lock-in and control ingestion costs.
 
 
 
@@ -147,3 +153,36 @@ Below is a detailed comparison of commercial Cloud Security Monitoring, Cloud SI
 | **[Wiz (Wiz Defend & Sensor)](https://wiz.io)** | **$32B Acquisition Scale** (Alphabet / Google acquisition) | 🧙 Cloud Detection & Response (CDR) correlating live cloud control-plane logs and eBPF runtime events with the Wiz Security Graph. | AWS CloudTrail, Azure, GCP, Kubernetes, Linux runtime sensor, identity & AI workloads | **Workload-based** (Annual enterprise contracts starting around **~$25,000+/year** metered by cloud workloads) | **No permanent free tier**; **14-day guided PoC / free trial** with cloud detection & graph risk assessment |
 
 | **[SentinelOne Singularity AI SIEM & Cloud](https://sentinelone.com)** | **~$6B–$8B+ Public Market Cap** (NYSE: S) | 💜 Autonomous AI SIEM and Cloud Workload Security platform powered by Purple AI and hyper-fast Singularity Data Lake ingestion. | AWS, Azure, GCP, Kubernetes, Linux/Windows, Okta, Palo Alto, OCSF open telemetry | **Ingest / Workload-based** (Singularity Cloud Workload from **~$15–$25/workload/mo**; AI SIEM by TB/day) | **No permanent free tier**; **14-day guided free trial** with Purple AI & Cloud Security live environment |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Category | Focus & Core Capabilities |
+|:---|:---|:---|
+| 🐦 **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers) | **Endpoint & Cloud Telemetry** | SQL-powered operating system instrumentation, monitoring, and analytics for Linux, macOS, and Windows. |
+| 🛡️ **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers) | **Unified XDR & SIEM** | Open-source security platform providing XDR, SIEM, FIM, vulnerability detection, and cloud security monitoring (AWS, Azure, GCP). |
+| 🦅 **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers) | **eBPF Runtime Detection** | CNCF-graduated cloud-native runtime security engine detecting anomalous Kubernetes, container, and Linux syscall activity. |
+| 📜 **[Sigma](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers) | **Detection-as-Code** | Generic, open signature format for SIEMs enabling portable threat-hunting and detection rules across cloud and endpoint logs. |
+| 🌐 **[Zeek](https://github.com/zeek/zeek)** [![GitHub stars](https://img.shields.io/github/stars/zeek/zeek?style=social&color=white)](https://github.com/zeek/zeek/stargazers) | **Network Security Monitoring** | Powerful network analysis framework producing high-level protocol logs and behavioral telemetry for threat hunting. |
+| 🦈 **[Suricata](https://github.com/OISF/suricata)** [![GitHub stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers) | **Network IDS / IPS** | High-performance, multi-threaded network threat detection engine supporting real-time IDS, IPS, and NSM. |
+| 🔍 **[MISP](https://github.com/MISP/MISP)** [![GitHub stars](https://img.shields.io/github/stars/MISP/MISP?style=social&color=white)](https://github.com/MISP/MISP/stargazers) | **Threat Intelligence (TIP)** | Open-source threat intelligence sharing platform for correlating IOCs, threat actors, and cloud attack patterns. |
+| 🐝 **[Cilium Tetragon](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers) | **eBPF Security Observability** | eBPF-based security observability and runtime enforcement for Kubernetes, containers, and cloud-native workloads. |
+| 🦖 **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers) | **DFIR & Endpoint Monitoring** | Advanced digital forensics and incident response (DFIR) tool for rapid endpoint visibility and threat hunting at scale. |
+| 🧅 **[Security Onion](https://github.com/Security-Onion-Solutions/securityonion)** [![GitHub stars](https://img.shields.io/github/stars/Security-Onion-Solutions/securityonion?style=social&color=white)](https://github.com/Security-Onion-Solutions/securityonion/stargazers) | **NSM & Enterprise SIEM** | Turnkey Linux distribution for threat hunting, enterprise security monitoring, and log management. |
+| 🔎 **[Aqua Tracee](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers) | **eBPF Runtime Security** | Linux runtime security and forensics tool using eBPF to trace system calls and detect container/cloud threats. |
+| 🏔️ **[Matano](https://github.com/matanolabs/matano)** [![GitHub stars](https://img.shields.io/github/stars/matanolabs/matano?style=social&color=white)](https://github.com/matanolabs/matano/stargazers) | **Serverless Security Data Lake** | Open-source serverless security data lake for AWS built on Apache Iceberg, OCSF, and Python detection-as-code. |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request to add new **Cloud Security Monitoring**, **Cloud SIEM**, **CDR**, **XDR**, or **eBPF runtime detection** tools, update pricing tiers, or refine open-source benchmarks.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market caps, and star counts are provided for informational purposes and may change over time. Always verify current pricing and licensing directly with the respective vendor or repository.
